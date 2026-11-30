@@ -1,236 +1,147 @@
 <div align="center">
 
-# Emre Arınç
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+  <img alt="emre@arinc:~$ whoami — Emre Arınç · Mobile Developer & IT Systems Specialist" src="assets/header-dark.svg" width="100%">
+</picture>
 
-### IT Systems Specialist | Infrastructure | Network | Security
+<br><br>
 
-Bursa, Türkiye  
-Windows Server • Active Directory • VMware • FortiGate • Veeam • Network Security
-
-<a href="mailto:emreearinc@gmail.com">
-<img src="https://img.shields.io/badge/Mail-emreearinc%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<a href="https://www.linkedin.com/in/emrearinc/">
-<img src="https://img.shields.io/badge/LinkedIn-emrearinc-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="https://github.com/emrearinc">
-<img src="https://img.shields.io/badge/GitHub-emrearinc-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+<a href="https://www.linkedin.com/in/emrearinc/"><img src="https://img.shields.io/badge/LinkedIn-emrearinc-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:emreearinc@gmail.com"><img src="https://img.shields.io/badge/Mail-emreearinc%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Mail"></a>
+<img src="https://img.shields.io/badge/Based_in-T%C3%BCrkiye-3dff8f?style=flat-square&labelColor=0a0d0b" alt="Based in Türkiye">
 
 </div>
 
----
+I sit where **infrastructure meets software**. I started out keeping servers, networks and firewalls healthy,
+moved into building ERP modules and R&D software, and today I ship **Flutter apps for iOS and Android**,
+still with an ops mindset: stable, secure, documented, automated.
 
-## Professional Summary
+```console
+emre@arinc:~$ cat now.txt
+→ Mobile Developer @ Proxan Yazılım ve Danışmanlık    Flutter · REST APIs · App Store & Google Play releases
+→ Finished a 260-hour Cyber Security Specialization   (Bilişim Academy · IATELS, 2026)
+→ Digging into                                        SIEM & log analysis · Wazuh · SOC fundamentals · Linux
+```
 
-I am an IT Systems Specialist focused on system administration, infrastructure operations, network management and security-oriented IT processes.
-
-My experience includes Windows Server environments, Active Directory administration, virtualization platforms, backup solutions, firewall management, user support and technical documentation.
-
-I aim to build IT environments that are stable, manageable, secure and well-documented.
-
----
-
-## Core Competencies
+## 🧰 Toolbox
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td valign="top" width="25%">
 
-### Systems & Infrastructure
+**📱 Software**
 
-- Windows Server administration
-- Active Directory user and role management
-- Group Policy basics
-- VMware ESXi operations
-- Veeam Backup & Replication
-- Server and endpoint troubleshooting
-- IT inventory and lifecycle tracking
+`Flutter` `Dart` `REST API`
+`SQLite / SQL` `Python`
+`PowerShell` `Git`
 
 </td>
-<td width="50%" valign="top">
+<td valign="top" width="25%">
 
-### Network & Security
+**🖥️ Systems**
 
-- FortiGate firewall operations
-- VLAN, DHCP, DNS and NAT concepts
-- VPN troubleshooting
-- Network access control
-- Backup and disaster recovery awareness
-- Log review and incident analysis mindset
-- ISO 27001 awareness
+`Windows Server`
+`Active Directory` `GPO`
+`VMware ESXi` `Veeam`
+
+</td>
+<td valign="top" width="25%">
+
+**🌐 Network & Security**
+
+`TCP/IP` `VLAN` `DHCP/DNS`
+`Routing & Switching`
+`FortiGate` `VPN`
+
+</td>
+<td valign="top" width="25%">
+
+**⚙️ IT Operations**
+
+`Microsoft 365`
+`SAP Business One`
+`Endpoint support`
+`Asset & incident mgmt`
 
 </td>
 </tr>
 </table>
 
----
-
-## Technical Stack
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
-<img src="https://img.shields.io/badge/Active_Directory-003366?style=for-the-badge&logo=microsoft&logoColor=white" />
-<img src="https://img.shields.io/badge/VMware_ESXi-607078?style=for-the-badge&logo=vmware&logoColor=white" />
-<img src="https://img.shields.io/badge/Veeam-00B336?style=for-the-badge&logo=veeam&logoColor=white" />
-<img src="https://img.shields.io/badge/FortiGate-EE3124?style=for-the-badge&logo=fortinet&logoColor=white" />
-<img src="https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white" />
-
-<br>
-
-<img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-
-</div>
-
----
-
-## Experience Snapshot
-
-<table>
-<tr>
-<td width="35%" valign="top">
-
-### IT Specialist  
-**Burtek Soğutma**  
-Dec 2025 - Present
-
-</td>
-<td width="65%" valign="top">
-
-- Managing daily IT operations and user support processes.
-- Supporting network infrastructure, firewall operations and endpoint continuity.
-- Taking part in SAP transition and infrastructure preparation processes.
-- Preparing technical documentation and improving operational standards.
-
-</td>
-</tr>
-
-<tr>
-<td width="35%" valign="top">
-
-### Software Development  
-**Tekaydınlar Otomotiv**  
-Jan 2023 - Aug 2025
-
-</td>
-<td width="65%" valign="top">
-
-- Worked on TÜBİTAK-supported R&D and digital transformation projects.
-- Developed SQL-based ERP modules and reporting structures.
-- Supported automation and documentation processes.
-
-</td>
-</tr>
-
-<tr>
-<td width="35%" valign="top">
-
-### IT Specialist  
-**Tekaydınlar Otomotiv**  
-Jan 2022 - Jan 2023
-
-</td>
-<td width="65%" valign="top">
-
-- Managed Windows Server, Active Directory and network infrastructure.
-- Worked with FortiGate firewall, switch infrastructure and access policies.
-- Supported backup, security policy and troubleshooting operations.
-
-</td>
-</tr>
-</table>
-
----
-
-## Certifications & Training
-
-| Area | Training |
-|---|---|
-| Network | CCNA Network Specialist |
-| Network | Network Fundamentals Training |
-| Virtualization | VMware vSphere ICM v8 |
-| Backup | Veeam Backup & Replication v12 |
-| Systems | Microsoft System Specialist |
-| Security | ISO 27001 Awareness |
-| Security | Hacktrick 2024 Cyber Security Event |
-| Automotive Safety | ISO 26262 Functional Safety |
-
----
-
-## Projects
-
-<table>
-<tr>
-<td width="35%" valign="top">
-
-### PasGeç Mobile App
-
-</td>
-<td width="65%" valign="top">
-
-Offline Flutter-based word guessing game using SQLite.  
-Includes team-based gameplay, scoring logic, word management and Play Store publishing process.
-
-</td>
-</tr>
-
-<tr>
-<td width="35%" valign="top">
-
-### ERP Module Development
-
-</td>
-<td width="65%" valign="top">
-
-SQL-based production planning and reporting modules developed to reduce manual workload and improve operational processes.
-
-</td>
-</tr>
-
-<tr>
-<td width="35%" valign="top">
-
-### EV Range Estimation Project
-
-</td>
-<td width="65%" valign="top">
-
-Worked on software components for electric vehicle range estimation and sensor data processing.
-
-</td>
-</tr>
-
-<tr>
-<td width="35%" valign="top">
-
-### Voice Command System
-
-</td>
-<td width="65%" valign="top">
-
-Contributed to interface, data processing and testing processes in a TÜBİTAK-supported R&D project.
-
-</td>
-</tr>
-</table>
-
----
-
-## Current Learning Focus
+## 🕓 Career log
 
 ```text
-Cyber Security
-Network Security
-SIEM & Log Analysis
-Wazuh
-SOC Fundamentals
-Linux Basics
-PowerShell Automation
-Incident Response Mindset
+* 2026.07 ── now       Mobile Developer             Proxan Yazılım ve Danışmanlık
+* 2025.12 ── 2026.07   IT Systems Specialist        Burtek Mutfak             SAP Business One rollout, L1–L2 support
+* 2023.07 ── 2025.08   Software Development         Tekaydınlar Otomotiv      TÜBİTAK R&D, SQL-based ERP modules
+* 2022.01 ── 2023.07   IT Systems Specialist        Tekaydınlar Otomotiv      Windows Server, AD, firewall & backups
+* 2019 ───── 2022      Computer Programming (A.D.)  Manisa Celal Bayar University
+```
+
+## 🚀 Things I've built
+
+<table>
+<tr>
+<td valign="top" width="50%">
+
+### [PasGeç](https://github.com/emrearinc/PasGec)
+Offline Flutter party game (taboo-style): teams, timer, scoring, jokers, and a full Google Play release.
+<br><sub>`Flutter` `Dart` `SQLite`</sub>
+
+</td>
+<td valign="top" width="50%">
+
+### Smart Range EV
+TÜBİTAK-supported project on electric vehicle range estimation: sensor data processing, prediction and testing.
+<br><sub>`R&D` `Python` `Testing`</sub>
+
+</td>
+</tr>
+<tr>
+<td valign="top" width="50%">
+
+### ERP Modules
+Production planning, costing and customer management modules on SQL, plus workflow automation that cut manual work.
+<br><sub>`SQL` `ERP` `Automation`</sub>
+
+</td>
+<td valign="top" width="50%">
+
+### Voice Command System
+TÜBİTAK-supported voice-controlled system: command validation, data processing and backend modules.
+<br><sub>`Backend` `Data processing` `UI/UX`</sub>
+
+</td>
+</tr>
+</table>
+
+## 📜 Certifications
+
+<details>
+<summary><b>13 certificates</b> across security, networking, systems and functional safety (click to expand)</summary>
+<br>
+
+| Year | Certificate | Issuer |
+|:---:|---|---|
+| 2026 | Cyber Security Specialization (260 h, exam) | Bilişim Academy · IATELS |
+| 2026 | Network Fundamentals (CCNA ITN) | Bilişim Academy |
+| 2024 | Microsoft System Specialist (90 h) | DataHouse Academy |
+| 2024 | Cisco CCNA Network Specialist (40 h) | DataHouse Academy |
+| 2024 | VMware vSphere ICM v8 (40 h) | DataHouse Academy |
+| 2024 | Veeam Backup & Replication v12 (12 h) | DataHouse Academy |
+| 2024 | Hacktrick 2024 Cyber Security Event | BTK Academy · USOM |
+| 2023 | ISO 26262 Road Vehicles: Functional Safety (12 h, exam) | Optival |
+| 2023 | Advanced Network Technologies | BTK Academy |
+| 2022 | Network Technologies Fundamentals | BTK Academy |
+| 2018 | CCNA R&S: Scaling Networks | Cisco Networking Academy |
+| 2017 | CCNA R&S: Routing & Switching Essentials | Cisco Networking Academy |
+| 2017 | CCNA R&S: Introduction to Networks | Cisco Networking Academy |
+
+</details>
+
+---
+
+<div align="center">
+<sub>Open to conversations about mobile apps, IT infrastructure and automation. <a href="mailto:emreearinc@gmail.com">Say hi</a>.</sub>
+</div>
